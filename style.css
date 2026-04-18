@@ -1,0 +1,24 @@
+
+    canvas
+      display: block
+      width: 100%
+      height: 100%
+
+  &__texts
+    z-index: 3
+
+  &__prefs,
+  &__stats,
+  &__theme
+    display: flex
+    flex-flow: column nowrap
+    justify-content: center
+    align-items: center
+    overflow: hidden
+    z-index: 4
+
+  &__theme
+    padding-top: 15em
+
+  &__buttons
+    z-index: 5
